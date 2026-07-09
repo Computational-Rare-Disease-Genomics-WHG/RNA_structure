@@ -1,0 +1,8 @@
+genome_path: "/hg38.fa"
+MANE_path: "/MANE.GRCh38.v1.0.ensembl_genomic.gff"
+
+runs:
+  - gene_name: "TBL1XR1"
+    target_exon: "2"
+  - gene_name: "TBL1XR1"
+    target_exon: "None"
